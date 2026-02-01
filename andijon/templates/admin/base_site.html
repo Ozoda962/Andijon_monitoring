@@ -1,0 +1,37 @@
+{% extends "unfold/layouts/base.html" %}
+{% load i18n %}
+
+{% block header %}
+  {{ block.super }}
+
+  {% get_current_language as LANGUAGE_CODE %}
+
+  <div style="padding: 10px 16px; text-align: right;">
+    <form action="{% url 'set_language' %}" method="post" style="display:inline-flex; gap:8px; align-items:center;">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.get_full_path }}">
+
+      <select name="language" onchange="this.form.submit()">
+        <option value="uz" {% if LANGUAGE_CODE == "uz" %}selected{% endif %}>O‘zbek</option>
+        <option value="ru" {% if LANGUAGE_CODE == "ru" %}selected{% endif %}>Русский</option>
+        <option value="en" {% if LANGUAGE_CODE == "en" %}selected{% endif %}>English</option>
+      </select>
+
+      <button type="submit" class="button">🌐</button>
+    </form>
+  </div>
+
+  <style>
+    .kors-header-title{
+      margin: 16px 0 8px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-weight: 900;
+      font-size: 16px;
+      letter-spacing: .4px;
+      text-transform: uppercase;
+      background: #f3f4f6;
+      border-left: 6px solid #2563eb;
+    }
+  </style>
+{% endblock %}

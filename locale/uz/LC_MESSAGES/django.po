@@ -1,0 +1,281 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-17 12:07+0500\n"
+"PO-Revision-Date: 2026-01-17 12:07+0500\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+
+#: .\andijon\admin.py:942
+msgid "Piezometr"
+msgstr "Piezometr"
+
+#: .\andijon\admin.py:943
+msgid "Yuqori byef"
+msgstr "Yuqori byef"
+
+#: .\andijon\admin.py:944
+msgid "Shelemer (SH)"
+msgstr "Shelemer (SH)"
+
+#: .\andijon\admin.py:945
+msgid "Vodosliv (V/S)"
+msgstr "Vodosliv (V/S)"
+
+#: .\andijon\admin.py:946
+msgid "Atves (845-2)"
+msgstr "Atves (845-2)"
+
+#: .\andijon\admin.py:947
+msgid "Otves"
+msgstr "Otves"
+
+#: .\andijon\admin.py:948
+msgid "Niveller (O.D-)"
+msgstr "Niveller (O.D-)"
+
+#: .\andijon\admin.py:971
+msgid "Log turi"
+msgstr "Log turi"
+
+#: .\andijon\admin.py:1100 .\andijon\admin.py:1333
+msgid "Turi"
+msgstr "Turi"
+
+#: .\andijon\admin.py:1104
+msgid "Grafik"
+msgstr "Grafik"
+
+#: .\andijon\admin.py:1252 .\andijon\admin.py:1350 .\andijon\models.py:415
+msgid "Qurilma"
+msgstr "Qurilma"
+
+#: .\andijon\admin.py:1256 .\andijon\admin.py:1354 .\andijon\models.py:435
+msgid "Joylashuv"
+msgstr "Joylashuv"
+
+#: .\andijon\admin.py:1260 .\andijon\admin.py:1358 .\andijon\models.py:460
+msgid "Seksiya"
+msgstr "Seksiya"
+
+#: .\andijon\admin.py:1329 .\andijon\models.py:519
+msgid "Datchik"
+msgstr "Datchik"
+
+#: .\andijon\models.py:380
+msgid "Vaqti"
+msgstr "Vaqti"
+
+#: .\andijon\models.py:382
+msgid "Havo harorati (°C)"
+msgstr "Havo harorati (°C)"
+
+#: .\andijon\models.py:385
+msgid "Yomg'ir sathi (mm)"
+msgstr "Yomg'ir sathi (mm)"
+
+#: .\andijon\models.py:388
+msgid "Qor sathi (mm)"
+msgstr "Qor sathi (mm)"
+
+#: .\andijon\models.py:391
+msgid "Shamol tezligi (m/s)"
+msgstr "Shamol tezligi (m/s)"
+
+#: .\andijon\models.py:392
+msgid "Shamol yo'nalishi (°)"
+msgstr "Shamol yo'nalishi (°)"
+
+#: .\andijon\models.py:396
+msgid "Havo namligi (%)"
+msgstr "Havo namligi (%)"
+
+#: .\andijon\models.py:399
+msgid "Atmosfera bosimi (hPa)"
+msgstr "Atmosfera bosimi (hPa)"
+
+#: .\andijon\models.py:403
+msgid "Ob-havo logi"
+msgstr "Ob-havo logi"
+
+#: .\andijon\models.py:404
+msgid "Ob-havo loglari"
+msgstr "Ob-havo loglari"
+
+#: .\andijon\models.py:416
+msgid "Qurilmalar"
+msgstr "Qurilmalar"
+
+#: .\andijon\models.py:436
+msgid "Joylashuvlar"
+msgstr "Joylashuvlar"
+
+#: .\andijon\models.py:461
+msgid "Seksiyalar"
+msgstr "Seksiyalar"
+
+#: .\andijon\models.py:520
+msgid "Datchiklar"
+msgstr "Datchiklar"
+
+#: .\andijon\models.py:560
+msgid "Formula"
+msgstr "Formula"
+
+#: .\andijon\models.py:561
+msgid "Formulalar"
+msgstr "Formulalar"
+
+#: .\andijon\models.py:602
+msgid "Virtual Ko‘rsatkich"
+msgstr "Virtual Ko‘rsatkich"
+
+#: .\andijon\models.py:603
+msgid "Ko‘rsatkichlar"
+msgstr "Ko‘rsatkichlar"
+
+#: .\andijon\models.py:625 .\andijon\models.py:664
+msgid "Bosim (MPa)"
+msgstr "Bosim (MPa)"
+
+#: .\andijon\models.py:626 .\andijon\models.py:665
+msgid "Bosim (m)"
+msgstr "Bosim (m)"
+
+#: .\andijon\models.py:627 .\andijon\models.py:666
+msgid "Deformatsiya X"
+msgstr "Deformatsiya X"
+
+#: .\andijon\models.py:628 .\andijon\models.py:667
+msgid "Deformatsiya Y"
+msgstr "Deformatsiya Y"
+
+#: .\andijon\models.py:629 .\andijon\models.py:668
+msgid "Deformatsiya Z"
+msgstr "Deformatsiya Z"
+
+#: .\andijon\models.py:630 .\andijon\models.py:669
+msgid "Sin(A)"
+msgstr "Sin(A)"
+
+#: .\andijon\models.py:631 .\andijon\models.py:670
+msgid "Sin(B)"
+msgstr "Sin(B)"
+
+#: .\andijon\models.py:632 .\andijon\models.py:671
+msgid "Vektor Og'ish"
+msgstr "Vektor og‘ish"
+
+#: .\andijon\models.py:633 .\andijon\models.py:672
+msgid "Temperatura"
+msgstr "Temperatura"
+
+#: .\andijon\models.py:634 .\andijon\models.py:673
+msgid "Temperatura X"
+msgstr "Temperatura X"
+
+#: .\andijon\models.py:635 .\andijon\models.py:674
+msgid "Temperatura Y"
+msgstr "Temperatura Y"
+
+#: .\andijon\models.py:636 .\andijon\models.py:675
+msgid "Temperatura Z"
+msgstr "Temperatura Z"
+
+#: .\andijon\models.py:637 .\andijon\models.py:677
+msgid "Suv sathi"
+msgstr "Suv sathi"
+
+#: .\andijon\models.py:638 .\andijon\models.py:678
+msgid "Suv sarfi"
+msgstr "Suv sarfi"
+
+#: .\andijon\models.py:639 .\andijon\models.py:676
+msgid "Loyqa"
+msgstr "Loyqa"
+
+#: .\andijon\models.py:640 .\andijon\models.py:679
+msgid "Suv hajmi"
+msgstr "Suv hajmi"
+
+#: .\andijon\models.py:645
+msgid "Datalogger kanali"
+msgstr "Datalogger kanali"
+
+#: .\andijon\models.py:646
+msgid "Datalogger kanallari"
+msgstr "Datalogger kanallari"
+
+#: .\andijon\models.py:691
+msgid "Fizik ko'rsatgich"
+msgstr "Fizik ko‘rsatkich"
+
+#: .\andijon\models.py:692
+msgid "Fizik ko'rsatgichlar"
+msgstr "Fizik ko‘rsatkichlar"
+
+#: .\andijon\models.py:718
+msgid "Datchik holati"
+msgstr "Datchik holati"
+
+#: .\andijon\models.py:719
+msgid "Datchik holatlari"
+msgstr "Datchik holatlari"
+
+#: .\andijon\templates\admin\andijon\datchiklog\change_list_with_export.html:9
+msgid "Excelga eksport"
+msgstr "Excelga eksport"
+
+msgid "Group"
+msgstr "Guruh"
+
+msgid "Groups"
+msgstr "Guruhlar"
+
+msgid "User"
+msgstr "Foydalanuvchi"
+
+msgid "Users"
+msgstr "Foydalanuvchi"
+
+msgid "Authentication and Authorization"
+msgstr "Autentifikatsiya va Avtorizatsiya"
+
+msgid "Crontabs"
+msgstr "Crontab jadvallari"
+
+msgid "Intervals"
+msgstr "Intervallar"
+
+msgid "Solar events"
+msgstr "Astronomik hodisalar"
+
+msgid "Clocked"
+msgstr "Aniq vaqtlar"
+
+msgid "Clocked schedules"
+msgstr "Aniq vaqt jadvallari"
+
+msgid "Periodic Tasks"
+msgstr "Davriy vazifalar"
+
+msgid "Periodic tasks"
+msgstr "Davriy vazifalar"
+
+msgid "Periodic Task"
+msgstr "Davriy vazifa"
+
+msgid "Periodic task"
+msgstr "Davriy vazifa"

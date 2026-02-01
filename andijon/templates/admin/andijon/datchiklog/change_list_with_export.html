@@ -1,0 +1,12 @@
+{% extends "admin/change_list.html" %}
+{% load i18n %}
+
+{% block object-tools %}
+  <div class="object-tools" style="display:flex; gap:8px; align-items:center;">
+    {{ block.super }}
+
+<a class="button" href="{% url 'admin:andijon_korsatgichlar_export_excel' %}?{{ request.GET.urlencode }}">
+      📥 {% trans "Excelga eksport" %}
+    </a>
+  </div>
+{% endblock %}

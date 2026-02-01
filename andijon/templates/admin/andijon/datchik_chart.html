@@ -1,0 +1,59 @@
+{% extends "admin/base_site.html" %}
+{% load i18n %}
+
+{% block content %}
+<div style="display:flex; gap:16px; align-items:center; flex-wrap:wrap; margin-bottom:12px;">
+  <form method="get" style="display:flex; gap:10px; align-items:end; flex-wrap:wrap;">
+    <div>
+      <label>From</label><br>
+      <input type="date" name="from" value="{{ date_from }}">
+    </div>
+    <div>
+      <label>To</label><br>
+      <input type="date" name="to" value="{{ date_to }}">
+    </div>
+
+    <div>
+      <label>Chart</label><br>
+      <select name="chart">
+        <option value="line" {% if chart_type == "line" %}selected{% endif %}>Line</option>
+        <option value="bar" {% if chart_type == "bar" %}selected{% endif %}>Bar</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Period</label><br>
+      <select name="period">
+        <option value="raw" {% if period == "raw" %}selected{% endif %}>Raw</option>
+        <option value="day" {% if period == "day" %}selected{% endif %}>Day</option>
+        <option value="month" {% if period == "month" %}selected{% endif %}>Month</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Agg</label><br>
+      <select name="agg">
+        <option value="avg" {% if agg == "avg" %}selected{% endif %}>Avg</option>
+        <option value="sum" {% if agg == "sum" %}selected{% endif %}>Sum</option>
+      </select>
+    </div>
+
+    <button class="button default" type="submit">🔎 Ko‘rish</button>
+  </form>
+</div>
+
+<canvas id="chart" height="120"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+  const labels = {{ labels_json|safe }};
+  const datasets = {{ datasets_json|safe }};
+
+  const ctx = document.getElementById('chart');
+  new Chart(ctx, {
+    type: "{{ chart_type }}",
+    data: { labels, datasets },
+    options: { responsive: true, interaction: { mode: 'index', intersect: false } }
+  });
+</script>
+{% endblock %}

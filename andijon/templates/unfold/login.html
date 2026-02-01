@@ -1,0 +1,50 @@
+{% extends "unfold/layouts/base_simple.html" %}
+{% load i18n static %}
+
+{% block title %}{% trans "Tizimga kirish" %}{% endblock %}
+
+{% block extrahead %}
+{{ block.super }}
+<style>
+  /* Fullscreen background */
+  body{
+    background: url("{% static 'img/login-bg.jpg' %}") no-repeat center center fixed !important;
+    background-size: cover !important;
+  }
+  /* Dark overlay */
+  body:before{
+    content:"";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    z-index: 0;
+  }
+
+  /* content above overlay */
+  main, .container, .content, .login, form{
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Unfold o'ng panel / rasm bloklarini o'chirish (agar bo'lsa) */
+  .login__image,
+  .login__side,
+  .login__aside{
+    display:none !important;
+  }
+
+  /* Welcome textlarni yashirish */
+  .login__welcome,
+  .login__subtitle,
+  .login__title + p{
+    display:none !important;
+  }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="max-w-md mx-auto">
+  <h1 class="text-2xl font-bold mb-6">{% trans "Tizimga kirish" %}</h1>
+  {{ block.super }}
+</div>
+{% endblock %}

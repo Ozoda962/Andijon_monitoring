@@ -1,0 +1,18 @@
+{% for app in app_list %}
+  <div class="app-{{ app.app_label }}">
+    {% for model in app.models %}
+      {% if model.is_header %}
+        <div class="kors-header-title">{{ model.name }}</div>
+      {% else %}
+        {# Unfold o'zi chizadigan normal model linklarini buzmaymiz #}
+        <div class="model-item">
+          {% if model.admin_url %}
+            <a href="{{ model.admin_url }}">{{ model.name }}</a>
+          {% else %}
+            {{ model.name }}
+          {% endif %}
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+{% endfor %}

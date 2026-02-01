@@ -1,0 +1,92 @@
+{% extends 'unfold/layouts/unauthenticated.html' %}
+{% load i18n static unfold %}
+
+{% block extrastyle %}
+  {{ block.super }}
+  {{ form.media }}
+
+  <style>
+    /* CHAP TOMONDA KATTA RASM */
+    .unauthenticated__image,
+    .login__image,
+    [data-unauthenticated-image]{
+      background-image: url("{% static 'img/login-bg.jpg' %}") !important;
+      background-size: cover !important;
+      background-position: center !important;
+      background-repeat: no-repeat !important;
+    }
+
+    /* RASM CHAPDA, LOGIN O'NGDA bo'lishi uchun ustunlarni almashtiramiz */
+    .unauthenticated,
+    .login{
+      direction: rtl;
+    }
+    .unauthenticated > *,
+    .login > *{
+      direction: ltr;
+    }
+
+    /* RASM 65-70% */
+    .unauthenticated__image,
+    .login__image,
+    [data-unauthenticated-image]{
+      flex: 1.9 !important;
+      min-width: 65% !important;
+    }
+
+    /* LOGIN 35% */
+    .unauthenticated__content,
+    .login__content,
+    [data-unauthenticated-content]{
+      flex: 1 !important;
+      min-width: 360px;
+    }
+
+    /* "Welcome back to" yozuvi chiqib qolsa — yashiramiz */
+    .login__welcome,
+    .login__subtitle{
+      display: none !important;
+    }
+  </style>
+{% endblock %}
+
+{% block title %}
+  {% trans "Tizimga kirish" %}
+{% endblock %}
+
+{% block content %}
+  {# Title'ni o'zimiz yozamiz, Welcome yo'q #}
+  {% include "unfold/helpers/unauthenticated_title.html" with title=_('Tizimga kirish') %}
+
+  {% include "unfold/helpers/messages.html" %}
+
+  {% if form.errors or form.non_field_errors %}
+    <div class="flex flex-col gap-4 mb-8 *:mb-0">
+      {% include "unfold/helpers/messages/errornote.html" with errors=form.errors %}
+      {% include "unfold/helpers/messages/error.html" with errors=form.non_field_errors %}
+    </div>
+  {% endif %}
+
+  <form action="{{ app_path }}" method="post" id="login-form">
+    {% csrf_token %}
+
+    {% include "unfold/helpers/field.html" with field=form.username %}
+    {% include "unfold/helpers/field.html" with field=form.password %}
+
+    <div class="flex flex-col gap-3 mt-6">
+      {% component "unfold/components/button.html" with submit=1 variant="primary" class="submit-row w-full" %}
+        {% trans "Kirish" %}
+        <span class="material-symbols-outlined relative right-0 transition-all group-hover:-right-1 text-sm">arrow_forward</span>
+      {% endcomponent %}
+
+      {% url 'admin_password_reset' as password_reset_url %}
+      {% url 'admin:admin_password_reset' as unfold_password_reset_url %}
+
+      {% if password_reset_url or unfold_password_reset_url %}
+        {% component "unfold/components/button.html" with href=password_reset_url|default:unfold_password_reset_url variant="secondary" class="password-reset-link w-full" %}
+          {% trans "Parol yoki login esdan chiqdimi?" %}
+        {% endcomponent %}
+      {% endif %}
+    </div>
+  </form>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+  <h1>Ob-havo fayl yuklash (JSON)</h1>
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button class="button default" type="submit">Yuklash</button>
+  </form>
+
+  <p style="margin-top:12px;">
+    JSON format misol:
+    <pre style="background:#111; color:#eee; padding:10px; border-radius:8px;">
+{
+  "ts": "2026-01-17T10:00:00",
+  "temperature": 12.4,
+  "rain": 0.6,
+  "snow": 0,
+  "wind_speed": 3.2,
+  "wind_direction": 90,
+  "humidity": 68,
+  "pressure": 1014
+}
+    </pre>
+  </p>
+{% endblock %}
